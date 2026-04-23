@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pyari Website ✨</title>
+    <style>
+        /* Website ka look aur feel */
+        body {
+            background-color: #fff0f6; /* Light pink background */
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            color: #ff85a2;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 25px;
+            box-shadow: 0 10px 20px rgba(255, 133, 162, 0.2);
+            text-align: center;
+            border: 3px dashed #ffb3c1;
+            max-width: 350px;
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: scale(1.05); /* Hover karne par thoda bada hoga */
+        }
+
+        h1 {
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+
+        p {
+            font-size: 16px;
+            color: #666;
+        }
+
+        .emoji-container {
+            font-size: 50px;
+            margin-bottom: 15px;
+            animation: bounce 2s infinite; /* Emoji bounce karega */
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-15px); }
+        }
+
+        .btn {
+            background-color: #ff85a2;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: bold;
+            margin-top: 15px;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn:hover {
+            background-color: #ff4d7d;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="emoji-container">🌸✨🎀</div>
+        <h1>Aapka Swagat Hai!</h1>
+        <p>Yeh ek bahut hi pyari aur simple website hai jo sirf aapke liye banayi gayi hai. Have a lovely day! ☁️🍭</p>
+        <a href="#" class="btn">Click Karein 💕</a>
+    </div>
+
+</body>
+</html>
